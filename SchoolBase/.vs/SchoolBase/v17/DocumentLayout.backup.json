@@ -1,0 +1,1143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\models\\difficultquestionitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\models\\difficultquestionitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\models\\difficultquestionsfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\models\\difficultquestionsfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\models\\studentratingitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\models\\studentratingitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\models\\studentratingfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\models\\studentratingfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\models\\studentpassratesummaryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\models\\studentpassratesummaryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\models\\studentpassratesummaryfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\models\\studentpassratesummaryfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\models\\studentpassrateitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\models\\studentpassrateitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\models\\studentpassratefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\models\\studentpassratefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\models\\studentmonthlyprogressitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\models\\studentmonthlyprogressitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\models\\studentmonthlyprogressfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\models\\studentmonthlyprogressfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\models\\grouptrenditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\models\\grouptrenditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\models\\grouptrendfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\models\\grouptrendfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\models\\groupleadersandlaggardsitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\models\\groupleadersandlaggardsitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\models\\groupleadersandlaggardsfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\models\\groupleadersandlaggardsfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\models\\dayofweekactivityitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\models\\dayofweekactivityitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\models\\dayofweekactivityfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\models\\dayofweekactivityfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\controllers\\purchasescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\controllers\\purchasescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\services\\efpurchaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\services\\efpurchaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\services\\dapperpurchaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\services\\dapperpurchaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\services\\ipurchaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\services\\ipurchaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\services\\topcustomerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\services\\topcustomerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\services\\purchaseupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\services\\purchaseupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\services\\purchasecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\services\\purchasecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\models\\purchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\models\\purchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\infrastructure\\auth\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\infrastructure\\auth\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\domain\\auth\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\domain\\auth\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\domain\\auth\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\domain\\auth\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\domain\\auth\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\domain\\auth\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\domain\\auth\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\domain\\auth\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\auth\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\auth\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\auth\\dtos\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\auth\\dtos\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\auth\\dtos\\loginwithcookierequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\auth\\dtos\\loginwithcookierequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\auth\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\auth\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\auth\\dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\auth\\dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\infrastructure\\reports\\reportqueries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\infrastructure\\reports\\reportqueries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\infrastructure\\reports\\dapperexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\infrastructure\\reports\\dapperexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\idapperexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\idapperexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\models\\studenttestresultsitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\models\\studenttestresultsitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\application\\reports\\models\\studenttestresultsfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\application\\reports\\models\\studenttestresultsfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\infrastructure\\auth\\httpcontextextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\infrastructure\\auth\\httpcontextextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\schoolbase.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\schoolbase.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\reports\\studenttestresults\\studenttestresultsitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\reports\\studenttestresults\\studenttestresultsitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\reports\\studenttestresults\\studenttestresultsfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\reports\\studenttestresults\\studenttestresultsfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\reports\\studentrating\\studentratingitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\reports\\studentrating\\studentratingitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\reports\\studentrating\\studentratingfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\reports\\studentrating\\studentratingfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\reports\\studentpassratesummary\\studentpassratesummaryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\reports\\studentpassratesummary\\studentpassratesummaryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\reports\\studentpassratesummary\\studentpassratesummaryfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\reports\\studentpassratesummary\\studentpassratesummaryfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\reports\\studentpassrate\\studentpassrateitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\reports\\studentpassrate\\studentpassrateitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\reports\\studentpassrate\\studentpassratefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\reports\\studentpassrate\\studentpassratefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\reports\\studentmonthlyprogress\\studentmonthlyprogressitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\reports\\studentmonthlyprogress\\studentmonthlyprogressitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\reports\\studentmonthlyprogress\\studentmonthlyprogressfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\reports\\studentmonthlyprogress\\studentmonthlyprogressfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\reports\\grouptrend\\grouptrenditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\reports\\grouptrend\\grouptrenditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\reports\\grouptrend\\grouptrendfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\reports\\grouptrend\\grouptrendfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\reports\\groupleadersandlaggards\\groupleadersandlaggardsitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\reports\\groupleadersandlaggards\\groupleadersandlaggardsitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\reports\\groupleadersandlaggards\\groupleadersandlaggardsfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\reports\\groupleadersandlaggards\\groupleadersandlaggardsfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\reports\\dayofweekactivity\\dayofweekactivityitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\reports\\dayofweekactivity\\dayofweekactivityitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|c:\\users\\\u043D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\schoolbase\\schoolbase\\reports\\dayofweekactivity\\dayofweekactivityfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68DA8244-A671-4396-9B22-56A6B084AB4B}|SchoolBase\\SchoolBase.csproj|solutionrelative:schoolbase\\reports\\dayofweekactivity\\dayofweekactivityfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DifficultQuestionItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\DifficultQuestionItem.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\Models\\DifficultQuestionItem.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\DifficultQuestionItem.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\Models\\DifficultQuestionItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:11:37.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DifficultQuestionsFilter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\DifficultQuestionsFilter.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\Models\\DifficultQuestionsFilter.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\DifficultQuestionsFilter.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\Models\\DifficultQuestionsFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:11:01.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentRatingItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentRatingItem.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\Models\\StudentRatingItem.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentRatingItem.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\Models\\StudentRatingItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:10:06.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentRatingFilter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentRatingFilter.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\Models\\StudentRatingFilter.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentRatingFilter.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\Models\\StudentRatingFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:09:23.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentPassRateSummaryItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentPassRateSummaryItem.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\Models\\StudentPassRateSummaryItem.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentPassRateSummaryItem.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\Models\\StudentPassRateSummaryItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:08:27.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentPassRateSummaryFilter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentPassRateSummaryFilter.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\Models\\StudentPassRateSummaryFilter.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentPassRateSummaryFilter.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\Models\\StudentPassRateSummaryFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:07:59.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentPassRateItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentPassRateItem.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\Models\\StudentPassRateItem.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentPassRateItem.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\Models\\StudentPassRateItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:07:23.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentPassRateFilter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentPassRateFilter.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\Models\\StudentPassRateFilter.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentPassRateFilter.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\Models\\StudentPassRateFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:06:52.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StudentMonthlyProgressItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentMonthlyProgressItem.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\Models\\StudentMonthlyProgressItem.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentMonthlyProgressItem.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\Models\\StudentMonthlyProgressItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:06:01.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentMonthlyProgressFilter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentMonthlyProgressFilter.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\Models\\StudentMonthlyProgressFilter.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentMonthlyProgressFilter.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\Models\\StudentMonthlyProgressFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:05:31.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GroupTrendItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\GroupTrendItem.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\Models\\GroupTrendItem.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\GroupTrendItem.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\Models\\GroupTrendItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:04:55.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GroupTrendFilter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\GroupTrendFilter.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\Models\\GroupTrendFilter.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\GroupTrendFilter.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\Models\\GroupTrendFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:04:22.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GroupLeadersAndLaggardsFilter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\GroupLeadersAndLaggardsFilter.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\Models\\GroupLeadersAndLaggardsFilter.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\GroupLeadersAndLaggardsFilter.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\Models\\GroupLeadersAndLaggardsFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:02:47.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DayOfWeekActivityItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\DayOfWeekActivityItem.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\Models\\DayOfWeekActivityItem.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\DayOfWeekActivityItem.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\Models\\DayOfWeekActivityItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:00:32.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DayOfWeekActivityFilter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\DayOfWeekActivityFilter.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\Models\\DayOfWeekActivityFilter.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\DayOfWeekActivityFilter.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\Models\\DayOfWeekActivityFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:59:54.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PurchasesController.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Controllers\\PurchasesController.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Controllers\\PurchasesController.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Controllers\\PurchasesController.cs",
+              "RelativeToolTip": "SchoolBase\\Controllers\\PurchasesController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAmwC8AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:50:52.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GroupLeadersAndLaggardsItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\GroupLeadersAndLaggardsItem.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\Models\\GroupLeadersAndLaggardsItem.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\GroupLeadersAndLaggardsItem.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\Models\\GroupLeadersAndLaggardsItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T06:47:43.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "SchoolBase\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:49:14.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EfPurchaseService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Services\\EfPurchaseService.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Services\\EfPurchaseService.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Services\\EfPurchaseService.cs",
+              "RelativeToolTip": "SchoolBase\\Services\\EfPurchaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:46:25.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DapperPurchaseService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Services\\DapperPurchaseService.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Services\\DapperPurchaseService.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Services\\DapperPurchaseService.cs",
+              "RelativeToolTip": "SchoolBase\\Services\\DapperPurchaseService.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAuwAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:44:36.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TopCustomerDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Services\\TopCustomerDto.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Services\\TopCustomerDto.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Services\\TopCustomerDto.cs",
+              "RelativeToolTip": "SchoolBase\\Services\\TopCustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:42:36.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PurchaseUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Services\\PurchaseUpdateDto.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Services\\PurchaseUpdateDto.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Services\\PurchaseUpdateDto.cs",
+              "RelativeToolTip": "SchoolBase\\Services\\PurchaseUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:41:54.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PurchaseCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Services\\PurchaseCreateDto.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Services\\PurchaseCreateDto.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Services\\PurchaseCreateDto.cs",
+              "RelativeToolTip": "SchoolBase\\Services\\PurchaseCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:41:17.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Purchase.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Models\\Purchase.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Models\\Purchase.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Models\\Purchase.cs",
+              "RelativeToolTip": "SchoolBase\\Models\\Purchase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:40:19.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Models\\Product.cs",
+              "RelativeToolTip": "SchoolBase\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:39:45.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Models\\Client.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Models\\Client.cs",
+              "RelativeToolTip": "SchoolBase\\Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:39:01.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Group.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Domain\\Auth\\Group.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Domain\\Auth\\Group.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Domain\\Auth\\Group.cs",
+              "RelativeToolTip": "SchoolBase\\Domain\\Auth\\Group.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:34:48.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IPurchaseService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Services\\IPurchaseService.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Services\\IPurchaseService.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Services\\IPurchaseService.cs",
+              "RelativeToolTip": "SchoolBase\\Services\\IPurchaseService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:24:56.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Refreshtoken.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Domain\\Auth\\Refreshtoken.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Domain\\Auth\\Refreshtoken.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Domain\\Auth\\Refreshtoken.cs",
+              "RelativeToolTip": "SchoolBase\\Domain\\Auth\\Refreshtoken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:35:27.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Domain\\Auth\\Student.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Domain\\Auth\\Student.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Domain\\Auth\\Student.cs",
+              "RelativeToolTip": "SchoolBase\\Domain\\Auth\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:34:03.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AuthDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Infrastructure\\Auth\\AuthDbContext.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Infrastructure\\Auth\\AuthDbContext.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Infrastructure\\Auth\\AuthDbContext.cs",
+              "RelativeToolTip": "SchoolBase\\Infrastructure\\Auth\\AuthDbContext.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAmwCEAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:21:56.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Domain\\Auth\\User.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Domain\\Auth\\User.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Domain\\Auth\\User.cs",
+              "RelativeToolTip": "SchoolBase\\Domain\\Auth\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:20:48.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "SchoolBase\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAcwDEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:16:38.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Auth\\AuthService.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Auth\\AuthService.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Auth\\AuthService.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Auth\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:12:37.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Auth\\IAuthService.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Auth\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Auth\\IAuthService.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Auth\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:11:44.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Auth\\DTOs\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Auth\\DTOs\\RegisterRequest.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Auth\\DTOs\\RegisterRequest.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Auth\\DTOs\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:10:53.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "SchoolBase\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAYwC8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:07:08.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "LoginWithCookieRequest.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Auth\\DTOs\\LoginWithCookieRequest.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Auth\\DTOs\\LoginWithCookieRequest.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Auth\\DTOs\\LoginWithCookieRequest.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Auth\\DTOs\\LoginWithCookieRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:10:17.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Auth\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Auth\\DTOs\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Auth\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Auth\\DTOs\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:09:47.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AuthResponse.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Auth\\DTOs\\AuthResponse.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Auth\\DTOs\\AuthResponse.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Auth\\DTOs\\AuthResponse.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Auth\\DTOs\\AuthResponse.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:08:55.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DapperExecutor.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Infrastructure\\Reports\\DapperExecutor.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Infrastructure\\Reports\\DapperExecutor.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Infrastructure\\Reports\\DapperExecutor.cs",
+              "RelativeToolTip": "SchoolBase\\Infrastructure\\Reports\\DapperExecutor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T06:52:43.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IDapperExecutor.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\IDapperExecutor.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\IDapperExecutor.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\IDapperExecutor.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\IDapperExecutor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T06:51:36.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "StudentTestResultsItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentTestResultsItem.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\Models\\StudentTestResultsItem.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentTestResultsItem.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\Models\\StudentTestResultsItem.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T06:49:23.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "StudentTestResultsFilter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentTestResultsFilter.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\Models\\StudentTestResultsFilter.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\Models\\StudentTestResultsFilter.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\Models\\StudentTestResultsFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T06:48:24.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ReportQueries.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Infrastructure\\Reports\\ReportQueries.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Infrastructure\\Reports\\ReportQueries.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Infrastructure\\Reports\\ReportQueries.cs",
+              "RelativeToolTip": "SchoolBase\\Infrastructure\\Reports\\ReportQueries.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:04:20.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\ReportService.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\ReportService.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\ReportService.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\ReportService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAwB0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:45:03.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "HttpContextExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Infrastructure\\Auth\\HttpContextExtensions.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Infrastructure\\Auth\\HttpContextExtensions.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Infrastructure\\Auth\\HttpContextExtensions.cs",
+              "RelativeToolTip": "SchoolBase\\Infrastructure\\Auth\\HttpContextExtensions.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowBcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T06:44:20.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "SchoolBase",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\SchoolBase.csproj",
+              "RelativeDocumentMoniker": "SchoolBase\\SchoolBase.csproj",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\SchoolBase.csproj",
+              "RelativeToolTip": "SchoolBase\\SchoolBase.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-22T06:35:40.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IReportService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\IReportService.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Application\\Reports\\IReportService.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Application\\Reports\\IReportService.cs",
+              "RelativeToolTip": "SchoolBase\\Application\\Reports\\IReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:43:20.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\appsettings.json",
+              "RelativeDocumentMoniker": "SchoolBase\\appsettings.json",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\appsettings.json",
+              "RelativeToolTip": "SchoolBase\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-11T13:00:22.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Program.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Program.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Program.cs",
+              "RelativeToolTip": "SchoolBase\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:57:47.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "StudentTestResultsItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentTestResults\\StudentTestResultsItem.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Reports\\StudentTestResults\\StudentTestResultsItem.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentTestResults\\StudentTestResultsItem.cs",
+              "RelativeToolTip": "SchoolBase\\Reports\\StudentTestResults\\StudentTestResultsItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:36:18.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "StudentTestResultsFilter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentTestResults\\StudentTestResultsFilter.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Reports\\StudentTestResults\\StudentTestResultsFilter.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentTestResults\\StudentTestResultsFilter.cs",
+              "RelativeToolTip": "SchoolBase\\Reports\\StudentTestResults\\StudentTestResultsFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:35:45.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "StudentRatingItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentRating\\StudentRatingItem.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Reports\\StudentRating\\StudentRatingItem.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentRating\\StudentRatingItem.cs",
+              "RelativeToolTip": "SchoolBase\\Reports\\StudentRating\\StudentRatingItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:34:58.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "StudentRatingFilter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentRating\\StudentRatingFilter.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Reports\\StudentRating\\StudentRatingFilter.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentRating\\StudentRatingFilter.cs",
+              "RelativeToolTip": "SchoolBase\\Reports\\StudentRating\\StudentRatingFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:34:32.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "StudentPassRateSummaryItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentPassRateSummary\\StudentPassRateSummaryItem.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Reports\\StudentPassRateSummary\\StudentPassRateSummaryItem.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentPassRateSummary\\StudentPassRateSummaryItem.cs",
+              "RelativeToolTip": "SchoolBase\\Reports\\StudentPassRateSummary\\StudentPassRateSummaryItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:27:29.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "StudentPassRateSummaryFilter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentPassRateSummary\\StudentPassRateSummaryFilter.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Reports\\StudentPassRateSummary\\StudentPassRateSummaryFilter.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentPassRateSummary\\StudentPassRateSummaryFilter.cs",
+              "RelativeToolTip": "SchoolBase\\Reports\\StudentPassRateSummary\\StudentPassRateSummaryFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:26:46.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "StudentPassRateItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentPassRate\\StudentPassRateItem.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Reports\\StudentPassRate\\StudentPassRateItem.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentPassRate\\StudentPassRateItem.cs",
+              "RelativeToolTip": "SchoolBase\\Reports\\StudentPassRate\\StudentPassRateItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:26:03.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "StudentPassRateFilter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentPassRate\\StudentPassRateFilter.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Reports\\StudentPassRate\\StudentPassRateFilter.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentPassRate\\StudentPassRateFilter.cs",
+              "RelativeToolTip": "SchoolBase\\Reports\\StudentPassRate\\StudentPassRateFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:25:23.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "StudentMonthlyProgressItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentMonthlyProgress\\StudentMonthlyProgressItem.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Reports\\StudentMonthlyProgress\\StudentMonthlyProgressItem.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentMonthlyProgress\\StudentMonthlyProgressItem.cs",
+              "RelativeToolTip": "SchoolBase\\Reports\\StudentMonthlyProgress\\StudentMonthlyProgressItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:11:07.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "StudentMonthlyProgressFilter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentMonthlyProgress\\StudentMonthlyProgressFilter.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Reports\\StudentMonthlyProgress\\StudentMonthlyProgressFilter.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\StudentMonthlyProgress\\StudentMonthlyProgressFilter.cs",
+              "RelativeToolTip": "SchoolBase\\Reports\\StudentMonthlyProgress\\StudentMonthlyProgressFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:06:14.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "GroupTrendItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\GroupTrend\\GroupTrendItem.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Reports\\GroupTrend\\GroupTrendItem.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\GroupTrend\\GroupTrendItem.cs",
+              "RelativeToolTip": "SchoolBase\\Reports\\GroupTrend\\GroupTrendItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:04:24.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "GroupTrendFilter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\GroupTrend\\GroupTrendFilter.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Reports\\GroupTrend\\GroupTrendFilter.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\GroupTrend\\GroupTrendFilter.cs",
+              "RelativeToolTip": "SchoolBase\\Reports\\GroupTrend\\GroupTrendFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:03:42.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "GroupLeadersAndLaggardsItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\GroupLeadersAndLaggards\\GroupLeadersAndLaggardsItem.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Reports\\GroupLeadersAndLaggards\\GroupLeadersAndLaggardsItem.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\GroupLeadersAndLaggards\\GroupLeadersAndLaggardsItem.cs",
+              "RelativeToolTip": "SchoolBase\\Reports\\GroupLeadersAndLaggards\\GroupLeadersAndLaggardsItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:02:18.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "GroupLeadersAndLaggardsFilter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\GroupLeadersAndLaggards\\GroupLeadersAndLaggardsFilter.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Reports\\GroupLeadersAndLaggards\\GroupLeadersAndLaggardsFilter.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\GroupLeadersAndLaggards\\GroupLeadersAndLaggardsFilter.cs",
+              "RelativeToolTip": "SchoolBase\\Reports\\GroupLeadersAndLaggards\\GroupLeadersAndLaggardsFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:00:19.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "DayOfWeekActivityItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\DayOfWeekActivity\\DayOfWeekActivityItem.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Reports\\DayOfWeekActivity\\DayOfWeekActivityItem.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\DayOfWeekActivity\\DayOfWeekActivityItem.cs",
+              "RelativeToolTip": "SchoolBase\\Reports\\DayOfWeekActivity\\DayOfWeekActivityItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T10:57:07.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "DayOfWeekActivityFilter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\DayOfWeekActivity\\DayOfWeekActivityFilter.cs",
+              "RelativeDocumentMoniker": "SchoolBase\\Reports\\DayOfWeekActivity\\DayOfWeekActivityFilter.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0434\u0435\u0436\u0434\u0430\\source\\repos\\SchoolBase\\SchoolBase\\Reports\\DayOfWeekActivity\\DayOfWeekActivityFilter.cs",
+              "RelativeToolTip": "SchoolBase\\Reports\\DayOfWeekActivity\\DayOfWeekActivityFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T10:51:24.54Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
